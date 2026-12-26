@@ -1,6 +1,7 @@
 name: probe
 on:
-  workflow_dispatch:
+  push:
+    branches: [probe-runner]
 jobs:
   on-macos-latest:
     runs-on: macos-latest
